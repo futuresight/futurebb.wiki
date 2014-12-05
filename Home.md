@@ -1,0 +1,1 @@
+Welcome to the FutureBB Technical Wiki. This is mostly technical stuff for developer reference, but you're welcome to look at it.
