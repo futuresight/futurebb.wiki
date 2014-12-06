@@ -2,7 +2,7 @@ Header links will be stored in the "header_links" config entry, in the following
 *Most basic element is <link>
 *Content of the tag is the text
 *If the "notranslate" attribute is not present, the text will be interpreted as a language key, otherwise it will be shown verbatim
-*It will be prefixed by the base URL if base="false" is not present
+*It will be prefixed by the base URL the "path" attribute is used, but not if the "url" attribute is used instead
 *Variables:
 **$username$ = username
 **$reghash$ = registration hash used as an anti-bot measure (the stuff that goes after /register)
