@@ -14,3 +14,5 @@
  * Form
  * After login
  * On logout
+* BBCode Parser
+ * Allow additional BBCode parsing, just put the message in as an argument and take it back as the return
