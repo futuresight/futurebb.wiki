@@ -1,10 +1,10 @@
 * Registration
- * CAPTCHA (add to page at the bottom)
+ * <s>CAPTCHA (add to page at the bottom)</s>
  * <s>Verification</s>
 * Posting
  * <s>Verify post (check it when submitting)</s>
- * Mailing subscriptions (actions after saving the post)
- * Additional page stuff (e.g. bbcode toolbar)
+ * <s>Mailing subscriptions (actions after saving the post)</s>
+ * <s>Additional page stuff (e.g. bbcode toolbar)</s>
 * Profile
  * Changing signature
 * Search
