@@ -1,0 +1,32 @@
+## review_registration
+Reviews a registration (e.g. CAPTCHA processing). On an error, return false and add the appropriate message to $errors (which should be declared global for the function).
+### Arguments
+* username: the desired username
+* password: the desired password
+* email: the desired email
+
+## show_captcha
+Show the CAPTCHA code at the bottom of the registration page. Takes no arguments.
+
+## bbcode_toolbar
+Shows the HTML code for a BBCode toolbar between the subject and message boxes (or above the message box if posting a reply). Takes no arguments.
+
+## new_topic
+Any code (e.g. subscriptions) that runs if a new topic is posted.
+### Arguments
+* subject: the subject
+* message: the completely UNPARSED content of the posted message
+* poster: the username of the user posting
+* forum_url: the URL component of the current forum (e.g. "my-great-forum")
+* topic_url: the URL component of the current topic (e.g. "futurebb-13-released-today")
+
+## new_post
+Any code (e.g. subscriptions) that runs if a new post is created as a reply (this does not run if the above hook is run).
+### Arguments
+* id: the new post ID
+* topic: the existing topic subject
+* topic_url: the existing topic URL
+* poster: the username of the user posting
+* message: the completely UNPARSED content of the posted message
+* forum_url: the URL component of the current forum
+* forum: the name of the current forum
