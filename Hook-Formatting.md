@@ -1,13 +1,3 @@
-In the extension directory, include a file called "hooks.php" which uses the following format:
-`<?php
-//this example requires usernames to be >= 10 characters when registering
-$hooks = array();
-$hooks['review-registration'] = array(
-	'review-registration' => function($args) {
-		global $errors;
-		if (strlen($args['username']) < 10) {
-			$errors[] = 'Your username must be >=10 characters';
-			return false;
-		}
-	}
-);`
+In the extension directory, include a file called "hooks.php". [Here is an example of such a file](https://gist.github.com/jacob-g/7a85de5c0ef58cbc22db)
+
+Basically, you have an array called $hooks, and each element of that array has the key of the name of the hook to which you are adding an event, and each element of that sub-array is the function to call. All arguments are passed in a single variable called $args as an array, and the contents of that array are dependent on the hook.
