@@ -30,3 +30,6 @@ Any code (e.g. subscriptions) that runs if a new post is created as a reply (thi
 * message: the completely UNPARSED content of the posted message
 * forum_url: the URL component of the current forum
 * forum: the name of the current forum
+
+## load_header
+Put any additional stuff that needs to go under the "<head>" tag, such as styles or scripts.
