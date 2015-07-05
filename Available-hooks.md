@@ -32,4 +32,4 @@ Any code (e.g. subscriptions) that runs if a new post is created as a reply (thi
 * forum: the name of the current forum
 
 ## load_header
-Put any additional stuff that needs to go under the "<head>" tag, such as styles or scripts.
+Put any additional stuff that needs to go under the "<head>" tag, such as styles or scripts. Takes no arguments.
