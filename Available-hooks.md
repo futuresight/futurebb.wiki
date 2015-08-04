@@ -11,6 +11,9 @@ Show the CAPTCHA code at the bottom of the registration page. Takes no arguments
 ## bbcode_toolbar
 Shows the HTML code for a BBCode toolbar between the subject and message boxes (or above the message box if posting a reply). Takes no arguments.
 
+## bbcode_toolbar_bottom
+Shows the HTML code for a BBCode toolbar between the message box and the list of available features. Takes no arguments.
+
 ## new_topic
 Any code (e.g. subscriptions) that runs if a new topic is posted.
 ### Arguments
