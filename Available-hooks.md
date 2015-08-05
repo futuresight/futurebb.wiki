@@ -18,7 +18,7 @@ Shows the HTML code for a BBCode toolbar between the subject and message boxes (
 ## bbcode_toolbar_bottom (1.4)
 Shows the HTML code for a BBCode toolbar between the message box and the list of available features. Takes no arguments.
 
-## new_topic
+## new_topic (1.3)
 Any code (e.g. subscriptions) that runs if a new topic is posted.
 ### Arguments
 * subject: the subject
@@ -27,7 +27,7 @@ Any code (e.g. subscriptions) that runs if a new topic is posted.
 * forum_url: the URL component of the current forum (e.g. "my-great-forum")
 * topic_url: the URL component of the current topic (e.g. "futurebb-13-released-today")
 
-## new_post
+## new_post (1.3)
 Any code (e.g. subscriptions) that runs if a new post is created as a reply (this does not run if the above hook is run).
 ### Arguments
 * id: the new post ID
@@ -38,7 +38,7 @@ Any code (e.g. subscriptions) that runs if a new post is created as a reply (thi
 * forum_url: the URL component of the current forum
 * forum: the name of the current forum
 
-## load_header
+## load_header (1.3)
 Put any additional stuff that needs to go under the "`<head>`" tag, such as styles or scripts. Takes no arguments.
 
 ## group_options_submit (1.4)
