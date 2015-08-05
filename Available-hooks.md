@@ -36,3 +36,11 @@ Any code (e.g. subscriptions) that runs if a new post is created as a reply (thi
 
 ## load_header
 Put any additional stuff that needs to go under the "`<head>`" tag, such as styles or scripts. Takes no arguments.
+
+## group_options_submit
+This runs in between generating $cfg_list and processing the submission for updating or creating user groups. Add additional options with $cfg_list as a global.
+### Arguments
+* new: true if creating a new group, false if updating an existing group
+
+## group_options_bottom
+Runs after generating the last regular row in the table of options. Takes no arguments.
