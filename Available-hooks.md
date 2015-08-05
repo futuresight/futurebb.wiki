@@ -1,17 +1,21 @@
-## review_registration
+This is a list of hooks available for extension developers. See the [existing extensions](http://futurebb.futuresight.org/extensions) for examples. Also see [[Hook Formatting]] for details.
+
+Please note that not all of these hooks are available in the current version of FutureBB (1.3), as many of them were implemented in the development builds.
+
+## review_registration (1.3)
 Reviews a registration (e.g. CAPTCHA processing). On an error, return false and add the appropriate message to $errors (which should be declared global for the function).
 ### Arguments
 * username: the desired username
 * password: the desired password
 * email: the desired email
 
-## show_captcha
+## show_captcha (1.3)
 Show the CAPTCHA code at the bottom of the registration page. Takes no arguments.
 
-## bbcode_toolbar
+## bbcode_toolbar (1.3)
 Shows the HTML code for a BBCode toolbar between the subject and message boxes (or above the message box if posting a reply). Takes no arguments.
 
-## bbcode_toolbar_bottom
+## bbcode_toolbar_bottom (1.4)
 Shows the HTML code for a BBCode toolbar between the message box and the list of available features. Takes no arguments.
 
 ## new_topic
@@ -37,10 +41,10 @@ Any code (e.g. subscriptions) that runs if a new post is created as a reply (thi
 ## load_header
 Put any additional stuff that needs to go under the "`<head>`" tag, such as styles or scripts. Takes no arguments.
 
-## group_options_submit
+## group_options_submit (1.4)
 This runs in between generating $cfg_list and processing the submission for updating or creating user groups. Add additional options with $cfg_list as a global.
 ### Arguments
 * new: true if creating a new group, false if updating an existing group
 
-## group_options_bottom
+## group_options_bottom (1.4)
 Runs after generating the last regular row in the table of options. Takes no arguments.
