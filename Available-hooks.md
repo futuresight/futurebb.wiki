@@ -48,3 +48,6 @@ This runs in between generating $cfg_list and processing the submission for upda
 
 ## group_options_bottom (1.4)
 Runs after generating the last regular row in the table of options. Takes no arguments.
+
+## user_promoted (1.4)
+Runs when the user is promoted from one user group to another.
