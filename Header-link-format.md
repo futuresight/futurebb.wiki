@@ -12,9 +12,8 @@ Header links will be stored in the "header_links" config entry, in the following
 **All listed permissions must be true, not just one
 **Example: "valid" means user must be logged in, "~valid" means the user is NOT logged in, "g_user_list g_edit_posts" means the user must be able to view the user list AND edit posts, and "g_mod_privs ~g_admin_privs" means the user must be a moderator AND NOT an administrator
 
-Here is an example (edit the source to see it, GitHub isn't rendering it correctly):
-<pre>
-<?xml version="1.0" ?>
+Here is an example:
+`<?xml version="1.0" ?>
 <linkset>
     <link path="">index</link>
     <link path="users/$username$" perm="valid">users</link>
@@ -25,5 +24,4 @@ Here is an example (edit the source to see it, GitHub isn't rendering it correct
     <link path="register/$reghash$" perm="~valid">register</link>
     <link path="logout" perm="valid">logout</link>
     <link url="http://yoursite.com" base="false" notranslate="true">EXTRA LINK</link>
-</linkset>
-</pre>
+</linkset>`
