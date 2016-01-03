@@ -5,7 +5,7 @@ Header links will be stored in the "header_links" config entry, in the following
 * It will be prefixed by the base URL the "path" attribute is used, but not if the "url" attribute is used instead
 * Variables:
     * $username$ = username
-    * reghash$ = registration hash used as an anti-bot measure (the stuff that goes after /register)
+    * $reghash$ = registration hash used as an anti-bot measure (the stuff that goes after /register)
 * To determine which users an link shows up for, use the "perm" attribute, and it uses the following format:
     * List each user group attribute a user must have separated by spaces ("valid" means logged in, everything else is the g_ format from the database)
     * Use ~ to mean NOT
